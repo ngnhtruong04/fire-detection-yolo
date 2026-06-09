@@ -1,0 +1,4 @@
+﻿Fire_map50,Fire_map50_95,Fire_precision,Fire_recall,Smoke_map50,Smoke_map50_95,Smoke_precision,Smoke_recall,fire_map50,fire_map50_95,fire_precision,fire_recall,imgsz,map50_95_all,map50_all,model,model_path,precision_all,recall_all,smoke_map50,smoke_map50_95,smoke_precision,smoke_recall,split
+0.129837,0.037984,0.254683,0.24281,0.030183,0.007381,0.111346,0.090055,,,,,512,0.022682,0.08001,model_1_best_nano_111,D:\fire-detection-yolo\models\best_nano_111.pt,0.183014,0.166433,,,,,val
+,,,,,,,,0.644708,0.258866,0.641097,0.648279,512,0.249639,0.597189,model_2_yolo11s_512_aug,D:\fire-detection-yolo\runs\detect\runs\fire_smoke_yolo11s_512_aug\weights\best.pt,0.636735,0.585013,0.549669,0.240411,0.632373,0.521747,val
+,,,,,,,,0.591954,0.224281,0.529286,0.635112,512,0.193176,0.502063,model_3_yolo11n_old_gpu_b16,D:\fire-detection-yolo\runs\detect\runs\fire_smoke_yolo_gpu_b16\weights\best.pt,0.521634,0.500705,0.412172,0.162071,0.513983,0.366298,val
